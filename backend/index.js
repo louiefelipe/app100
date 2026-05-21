@@ -46,7 +46,7 @@ app.delete("/excluir/:id", (req, res) => {
     });
   });
 
-app.use(cors());
+app.use(cors()); //conecta front com back
 app.use(express.json());
 
 app.post("/register",(req, res)=>{
